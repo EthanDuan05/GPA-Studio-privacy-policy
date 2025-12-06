@@ -19,7 +19,7 @@ Users may delete all locally stored data at any time by deleting the app or usin
 
 ## Contact
 If you have any questions about this privacy policy, please contact:
-your@email.com
+ethanduan05@gmail.com
 
 
 ---
@@ -45,4 +45,4 @@ GPA Studio 非常重视您的隐私，并遵循数据最小化原则进行设计
 
 ## 联系方式
 如对本隐私政策有任何疑问，请通过以下邮箱联系我们：
-your@email.com
+ethanduan05@gmail.com
